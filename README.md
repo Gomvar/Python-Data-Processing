@@ -4,13 +4,13 @@ A collection of Python projects focused on data processing, file manipulation, a
 
 Projects
 
-1. txt-excel-data-transfer
+1. txt-xslx-to-xslx
 
 Automates data extraction and transfer between TXT and Excel files.
 
 Technologies: Python, Tkinter, OpenPyXL.
 
-2. txts-to-txt
+2. TXT-File-Consolidator
 
 Automate the extraction of data from one TXT file to another TXT file.
 
