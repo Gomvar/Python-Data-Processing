@@ -1,23 +1,16 @@
-Python Data Processing
+Description:
+A Python tool designed to match and combine records from CSV and Excel files using a common identification key.
+The program searches for matching records, handles repeated keys, and transfers the combined data into specific columns of an existing Excel workbook.
 
-A collection of Python projects focused on data processing, file manipulation, and workflow automation.
+Features:
+-Read and process CSV and Excel files.
+-Normalize identification keys for matching.
+-Match records using a common key.
+-Handle repeated keys while preserving record order.
+-Combine information from different data sources.
+-Transfer processed records to specific Excel columns.
+-Append results to an existing Excel worksheet.
 
-Projects
-
-1. txt-xslx-to-xslx
-
-Automates data extraction and transfer between TXT and Excel files.
-
-Technologies: Python, Tkinter, OpenPyXL.
-
-2. TXT-File-Consolidator
-
-Automate the extraction of data from one TXT file to another TXT file.
-
-Technologies: Python, Tkinter, Os.
-
-3. excel-to-csv-consolidation
-
-Automate the extraction of data from Excel files to CSV file.
-
-Technologies: Python, Tkinter, OpenPyXL, CSV module.
+Notes:
+The input files must follow the expected column structure. The CSV identification key must be located in the tenth column, while the Excel identification key must be located in the first column.
+The destination workbook must contain the appropriate worksheet structure.
