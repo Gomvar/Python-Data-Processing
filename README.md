@@ -1,17 +1,20 @@
-Python Data Processing
+Description:
+A Python tool designed to extract and consolidate data from multiple Excel files into a single CSV file.
+The program filters records based on numerical values in the first column and processes date and time information before exporting the data.
 
-A collection of Python projects focused on data processing, file manipulation, and workflow automation.
+Features:
+-Select multiple Excel files through a graphical interface.
+-Extract data from Excel worksheets.
+-Filter records based on the first column.
+-Separate date and time values into individual fields.
+-Export processed records to a CSV file.
+-Append data to an existing CSV file or create a new one.
 
-Projects
+Technologies:
+-Python
+-Tkinter
+-OpenPyXL
+-CSV module
 
-1. txt-xslx-to-xslx
-
-Automates data extraction and transfer between TXT and Excel files.
-
-Technologies: Python, Tkinter, OpenPyXL.
-
-2. TXT-File-Consolidator
-
-Automate the extraction of data from one TXT file to another TXT file.
-
-Technologies: Python, Tkinter, Os.
+Notes:
+The program processes .xlsx files and exports records whose first column contains a numerical value. Existing CSV files are not overwritten; new records are appended.
