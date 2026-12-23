@@ -15,3 +15,9 @@ Technologies: Python, Tkinter, OpenPyXL.
 Automate the extraction of data from one TXT file to another TXT file.
 
 Technologies: Python, Tkinter, Os.
+
+3. excel-to-csv-consolidation
+
+Automate the extraction of data from Excel files to CSV file.
+
+Technologies: Python, Tkinter, OpenPyXL, CSV module.
