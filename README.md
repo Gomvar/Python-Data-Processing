@@ -10,11 +10,5 @@ Features:
 -Export processed records to a CSV file.
 -Append data to an existing CSV file or create a new one.
 
-Technologies:
--Python
--Tkinter
--OpenPyXL
--CSV module
-
 Notes:
 The program processes .xlsx files and exports records whose first column contains a numerical value. Existing CSV files are not overwritten; new records are appended.
