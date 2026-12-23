@@ -9,3 +9,6 @@ Features:
 -Validating compatibility among input files.
 -Automated merging and transfer of records.
 -Applying number formats and formulas in Excel.
+
+Note:
+The program is designed to work with a specific structure of TXT and Excel files. The input files must conform to the formats expected by the program.
